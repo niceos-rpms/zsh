@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://zsh.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "zsh",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "zsh"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "764e01e73d05a2aa8fb7139d60b17604153ad5a69cd63e4f4db2e66869a267c0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d6bff0b3cfbcc5ab521a92e33c8d61d11128299e5b4215d366b4943988104a3a"
+        }
+      ],
+      "purl": "pkg:rpm/zsh@5.9-1",
+      "type": "library",
+      "version": "5.9-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b8d1ecedd5b5e81fbf1918e876752a7dd948e05c1a0dba10ab863842d45acd5"
+        }
+      ],
+      "name": "zsh-5.9.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.zsh.org/pub/zsh-5.9.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "zsh-5.9.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ff1d1e79c760b1f51ab0e85b6746124c592702c01a504c83b86057886ee79eda"
+        }
+      ],
+      "name": "zprofile.rhs",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zprofile.rhs"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "zprofile.rhs"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60954a2fe8b1253f37d9b9855f65b3b0cfcd273d18e7a1b423fd3184827b848e"
+        }
+      ],
+      "name": "zshrc",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zshrc"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "zshrc"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://zsh.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "zsh",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "zsh"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "764e01e73d05a2aa8fb7139d60b17604153ad5a69cd63e4f4db2e66869a267c0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d6bff0b3cfbcc5ab521a92e33c8d61d11128299e5b4215d366b4943988104a3a"
+        }
+      ],
+      "purl": "pkg:rpm/zsh@5.9-1",
+      "type": "library",
+      "version": "5.9-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

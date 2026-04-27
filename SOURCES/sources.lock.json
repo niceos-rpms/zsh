@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 3,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "zsh-5.9.tar.xz",
+      "gost12": "d8405fc48c4f48facf75cff00e42379fbd77a95b99a837c439e6eef0092df031",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "zsh-5.9.tar.xz",
+      "remote_url": "https://www.zsh.org/pub/zsh-5.9.tar.xz",
+      "sha256": "9b8d1ecedd5b5e81fbf1918e876752a7dd948e05c1a0dba10ab863842d45acd5",
+      "size": 3332400,
+      "token": "https://www.zsh.org/pub/zsh-5.9.tar.xz",
+      "wanted": "zsh-5.9.tar.xz"
+    },
+    {
+      "dst_name": "zprofile.rhs",
+      "gost12": "061aa5e036c2ad9c62f0078f064077b92bb80626e3548c25c4dd210e0e11c625",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "zprofile.rhs",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zprofile.rhs",
+      "sha256": "ff1d1e79c760b1f51ab0e85b6746124c592702c01a504c83b86057886ee79eda",
+      "size": 1051,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zprofile.rhs",
+      "wanted": "zprofile.rhs"
+    },
+    {
+      "dst_name": "zshrc",
+      "gost12": "5b1872aa02e4310549af0dda9e8347d1cc89b4e4657c04d86162d63a24e6b976",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "zshrc",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zshrc",
+      "sha256": "60954a2fe8b1253f37d9b9855f65b3b0cfcd273d18e7a1b423fd3184827b848e",
+      "size": 22290,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/zsh/zshrc",
+      "wanted": "zshrc"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "zsh",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.9-1",
+    "name": "zsh",
+    "release": "1",
+    "version": "5.9"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "zsh.spec",
+    "gost12": "1c15765746f2fcce2a455a4476d53b9303159e16e9757a85b9a73d0995f49b67",
+    "preprocessed_sha256": "9a1189c62890b349e97a3d7eac24b40940c52489dc4d6f05692ba41d3994400e",
+    "sha256": "764e01e73d05a2aa8fb7139d60b17604153ad5a69cd63e4f4db2e66869a267c0"
+  }
+}
